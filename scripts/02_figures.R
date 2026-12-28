@@ -47,9 +47,9 @@ plot <- sampled |>
     title = "The form of identity branding varies across districts",
     x = "Share of captured listings", y = NULL,
     caption = paste(
-      "Denominator: all captured restaurants in each district. Categories can overlap.",
+      "Denominator: all captured listings in each district. Categories can overlap.",
       "Lines: conditional 95% query-point bootstrap intervals; omitted for zero counts.",
-      "Labels describe signboards, not owners' caste. Intervals exclude classification error.",
+      "Labels describe listed names, not owners' caste. Intervals exclude classification error.",
       sep = "\n"
     )
   ) +

@@ -50,12 +50,14 @@ all other coding decisions fixed; it does not bound dictionary false
 negatives or platform selection.
 
 The R linker searches all candidates within 200 m instead of using the
-old fixed spatial bucket neighborhood. It chooses the highest token
-Jaccard score, breaking ties by input order, and enforces one-to-one
-links. Normalization and candidate-order changes can change matches even
-where the old counts reproduced. Grid denominators change as shown
-above; `out/tab/linkage_changes.csv` records changed links for
-inspection. Linkage uncertainty is not included in any interval.
+old fixed spatial bucket neighborhood. It processes OSM records in file
+order. Each record takes the highest-scoring available Places match that
+meets the token Jaccard threshold, breaking ties by input order. A later
+record cannot claim that match even if its score is higher.
+Normalization and candidate-order changes can change matches even where
+the old counts reproduced. Grid denominators change as shown above;
+`out/tab/linkage_changes.csv` records changed links for inspection.
+Linkage uncertainty is not included in any interval.
 
 ## Query-point bootstrap and selection
 
