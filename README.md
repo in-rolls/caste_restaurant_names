@@ -1,19 +1,22 @@
 
 # Caste and community in Indian restaurant names
 
-How often do restaurants put caste or community identity in their names?
-We study 21,719 restaurant listings captured around randomly selected
-street segments in eight Indian districts, three earlier city grid
-collections, and digitized trade directories from 1918–1928. The outcome
-is branding on a signboard, not an inference about an owner’s caste or
-the clientele.
+How often do restaurant listings include caste, community or regional
+markers? We study 21,719 listings captured around randomly selected
+street segments in eight Indian districts. We separately analyze three
+earlier city grids and digitized trade directories from 1918–1928. We
+observe listed names. We cannot verify the wording on physical signs or
+infer the caste of owners or customers.
 
-Confirmed identity branding ranges from 2.4% to 7.6% of captured
-listings across the sampled districts. Explicit upper-caste labels occur
-in at most 0.8% of captured names. The southern collections feature
-regional cuisine; surnames and merchant communities account for more of
-the northern pattern. These are descriptive comparisons of platform
-listings, not population estimates for every restaurant in a district.
+Under our dictionary and review rules, 2.4% to 7.6% of captured listings
+in each district contain a marker. The high end depends on how we treat
+place names. In Mysuru, ignoring “Mysore” and “Mysuru” as markers
+reduces the count from 69 to 33 of 904 listings (3.7%). Explicit
+upper-caste labels occur in at most 0.8% of captured names. The southern
+collections feature regional cuisine; surnames and merchant communities
+account for more of the northern pattern. These are descriptive
+comparisons of platform listings, not population estimates for every
+restaurant in a district.
 
 ## Results
 
@@ -27,6 +30,9 @@ listings, not population estimates for every restaurant in a district.
 | Jaipur | 1771 | 3.7 \[2.7, 4.7\] | 0.6 | 2.1 | 1.0 | 0.00 | 0 |
 | Chennai | 5025 | 3.0 \[2.5, 3.6\] | 2.5 | 0.4 | 0.2 | 0.04 | 1 |
 | Kolkata | 3768 | 2.4 \[1.9, 3.0\] | 0.5 | 1.0 | 0.9 | 0.00 | 0 |
+
+Categories can overlap. Each matching listing counts once in the “Any”
+column.
 
 The intervals are conditional 95% percentile bootstrap intervals over
 query points, using the collector’s retained first-capture assignments.

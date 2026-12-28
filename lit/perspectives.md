@@ -1,11 +1,15 @@
-# What the caste literature says about our signboards
+# What the caste literature says about restaurant names
+
+These are hypotheses about naming practices. We observe listed names,
+which may differ from physical signs. We cannot observe the intentions
+of restaurant owners or how customers understand the names.
 
 Notes reading the naan-significant results against the classic and
 qualitative literature on caste, and what each tradition predicts, explains,
-or contests. Numbers referenced are from the README tables (sampled v3 and
-grid v2 estimates, and the 1918-1928 directory corpus).
+or contests. The counts use the current matches, the surname screen and
+the 1918-1928 directory corpus.
 
-## Dumont: the purity idiom, confirmed for 1925 and broken by 2026
+## Dumont: the purity idiom
 
 Dumont's *Homo Hierarchicus* (1966) reads caste as a single ideological
 order organized by purity and pollution, with jati rank derivative of that
@@ -13,11 +17,10 @@ religious axis. His signboard prediction: eateries signal *position in the
 purity order*, in the idiom of purity itself, without needing jati names.
 The 1925 Madras classified list is nearly a Dumont exhibit: "Hindu
 Restaurant" (pure), "Military Hotel" (meat, impure), Vilas/Bhavan
-(Sanskritic-vegetarian register), and no caste words. The 2026 data breaks
-with him twice. The purity axis has nearly vanished from names. And what
-displays now is identity-pride rather than rank: Bengaluru's Gowda military
-hotels put a caste name on the *impure* pole of the old classification, a
-combination Dumont's scheme cannot produce. (On Bangalore's military-hotel
+(Sanskritic-vegetarian register), and no caste words. The modern dictionary omits
+many purity terms, so it cannot establish whether this idiom has faded.
+Bengaluru's Gowda military hotels combine
+a caste name with the *impure* pole of the old classification. (On Bangalore's military-hotel
 institution, see the popular record; the form is Vokkaliga/Gowda-associated
 non-vegetarian eateries.)
 
@@ -27,13 +30,10 @@ Srinivas gives us two tools. Sanskritization: upward emulation of twice-born
 practice, above all vegetarianism. The dominant caste: locally powerful by
 land and numbers, not by ritual rank. Our surname geography tracks
 dominance, not varna: Gowda (Vokkaliga, dominant in south Karnataka), Reddy
-(Andhra), Yadav (the OBC ascendancy of UP and Bihar; 16 of Varanasi's 25
-surname matches), Patel, and Meena (east Rajasthan Scheduled Tribe with a
-strong public-sector presence; the only SC/ST surname visible anywhere).
-Signboards display local confidence. This explains what a ritual-rank
-theory cannot: zero Brahmin labels across the North next to a thriving
-population of Yadav dhabas. The surviving Brahmin-labeled cafes of
-Bengaluru and Mysuru read as sanskritization monetized: a heritage brand
+(Andhra), Yadav (the OBC ascendancy of UP and Bihar; 16 of Varanasi's 24
+surname/title matches), and Patel. Varanasi also has one explicit Brahmin
+label, counted in the separate upper-caste category. The surviving
+Brahmin-labeled cafes of Bengaluru and Mysuru read as sanskritization monetized: a heritage brand
 whose content, for the customer, is vegetarian hygiene.
 
 ## Marriott and Appadurai: the transaction is gone; the semiotics moved
@@ -43,13 +43,12 @@ Appadurai (1981) called food the medium of "gastro-politics," able to
 homogenize or heterogenize its transactors. A restaurant anonymizes the
 transaction: cash replaces the inter-jati food matrix, and when the cook's
 hand stops mattering contractually, the signal on the door loses value.
-That is a clean reading of our tenfold collapse. But the heterogenizing
-pole did not die; it migrated into diet words. "Pure veg" signage, and the
+The two sources cannot measure a tenfold decline. The 1925 directory
+includes markers such as Hindu and Military that the modern dictionary
+does not track. One possibility is a shift into diet words. "Pure veg" signage, and the
 2024 Zomato pure-veg-fleet controversy, are the modern descendants of
 "Hindu Restaurant" - purity semiotics without caste vocabulary. Our
-dictionary does not count "pure veg," which means our estimate of identity
-signaling is a floor: we measure the caste-worded channel and leave the
-diet-worded channel unmeasured.
+dictionary does not count "pure veg," so that channel remains unmeasured.
 
 ## Khare: Lucknow's hearth stays home; the trade goes to the Yadavs
 
@@ -57,7 +56,7 @@ Khare's *The Hindu Hearth and Home* (1976) maps the ranked, purity-graded
 domestic kitchen of Lucknow's Kanya-Kubja Brahmins. His world predicts that
 Brahmin food identity in Lucknow is domestic and that commercial cooking is
 franchised out in honorific form. Our Lucknow looks like that: the Brahmin
-presence on signs is "Pandit Ji" establishments (the honorific selling
+reference in names is "Pandit Ji" establishments (the honorific selling
 trust and purity), while the volume brand is Yadav, often with the jati's
 occupational continuity showing ("Yadav Dudh Dairy & Sweets" - the milk
 trade turned eatery).
@@ -71,11 +70,11 @@ business strategy; Thorat and Attewell's audit study showed the name alone
 moves callbacks; Parmar (2020) documents urban Gujaratis changing surnames
 to shed stigmatized markers. The joint prediction: the signboard is a
 choice, and the choice is asymmetric - display when the name carries
-dominance or trust, conceal when it carries stigma. That is precisely our
-third finding: upper-caste and merchant surnames at 1-3% against SC/ST
-surnames at effectively zero outside Jaipur's Meena. The near-zero is not
-evidence of absent Dalit ownership; it is most plausibly the concealment
-margin, and it is the result the qualitative literature explains best.
+dominance or trust, conceal when it carries stigma. The surname screen flags
+76 listings across the eight districts for contextual review, including
+13 in Jaipur. Without that review or independent information on ownership,
+we cannot distinguish deliberate concealment from other reasons why
+a surname might be absent.
 
 ## Damodaran: merchant names are occupational, not purity, claims
 
@@ -83,7 +82,7 @@ margin, and it is the result the qualitative literature explains best.
 region by region: mercantile communities first, dominant agrarian castes
 later. The halwai (sweet-maker) tradition of the Gupta/Agarwal belt
 predicts merchant-surname food branding in the North - and our merchant
-column runs 1.0-1.9% in Delhi, Lucknow, Jaipur, and Kolkata against
+column runs 0.9-1.9% in Delhi, Lucknow, Jaipur, and Kolkata against
 0.1-0.2% in the South. "Gupta Sweets" is an occupational-caste brand, a
 different speech act from "Brahmin's Cafe."
 
@@ -91,15 +90,14 @@ different speech act from "Brahmin's Cafe."
 
 Conlon (1995) showed Udupi Brahmin hotels teaching a hesitant public to eat
 out; Krishnendu Ray's ethnic-restaurateur work shows identity packaged as
-cuisine for consumption by outsiders. The South's channel is exactly that
+cuisine for consumption by outsiders. The South's channel could be that
 absorption: Udupi, Chettinad, and Andhra are caste and community histories
-that survive on signboards as cuisine categories anyone may buy. On this
-reading the South did not keep more caste on its signs than the North; it
-finished laundering caste into taste earlier.
+that appear in listings as cuisine categories anyone may buy. The listing
+data alone cannot date that shift.
 
 ## What our data cannot say
 
-Branding is not ownership; we observe the sign, not the proprietor. We have
+We observe the listing name, which does not establish ownership. We have
 no customer side: whether patrons select on these names is unmeasured. We
 do not count "pure veg" and its diet-purity kin, so the modern purity
 channel is invisible to the dictionary. And the avoidance-versus-
@@ -123,7 +121,7 @@ observational question.
    matrimonial sample to quantify the domain contrast the introduction
    asserts (caste everywhere there, nowhere here).
 5. **Thacker's directories, 1930s-1950s**: mid-century points between 1925
-   and 2025 to date the collapse.
+   and 2025 to investigate change with common coding.
 6. **A Dalit-branded eatery press corpus** (they make news because they are
    rare; Shahu Patole's *Dalit Kitchens of Marathwada* as the qualitative
    anchor) to bound the concealment reading.
@@ -135,7 +133,7 @@ observational question.
 ## Sources
 
 Dumont, *Homo Hierarchicus* (1966). Srinivas on sanskritization and the
-dominant caste. Marriott 1968; Appadurai 1981 (both in README refs).
+dominant caste. Marriott 1968; Appadurai 1981.
 Khare, *The Hindu Hearth and Home* (Vikas, 1976). Conlon 1995. Jodhka &
 Newman, "In the Name of Globalisation," EPW 42(41), 2007. Thorat &
 Attewell, "The Legacy of Social Exclusion," EPW 2007. Parmar, "Transacting

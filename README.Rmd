@@ -16,20 +16,27 @@ historical <- read_table("out/tab/historical.csv")
 madras <- historical |> filter(year == 1925, city == "Madras", segment == "indian")
 diagnostics <- read_table("out/tab/diagnostics.csv")
 review <- read_table("out/tab/review.csv")
+mysuru_sensitivity <- read_table("out/tab/sensitivity.csv") |>
+  filter(region_id == "mys2", group == "any", specification == "exclude_own_city")
+stopifnot(nrow(mysuru_sensitivity) == 1L, mysuru_sensitivity$n == any$n[any$region_id == "mys2"])
 pct <- function(x) sprintf("%.1f%%", 100 * x)
 ```
 
 # Caste and community in Indian restaurant names
 
-How often do restaurants put caste or community identity in their names?
-We study `r format(sum(any$n), big.mark = ",")` restaurant listings captured
-around randomly selected street segments in eight Indian districts,
-three earlier city grid collections, and digitized trade directories from
-1918–1928. The outcome is branding on a signboard, not an inference about
-an owner's caste or the clientele.
+How often do restaurant listings include caste, community or regional markers?
+We study `r format(sum(any$n), big.mark = ",")` listings captured around
+randomly selected street segments in eight Indian districts. We separately
+analyze three earlier city grids and digitized trade directories from
+1918–1928. We observe listed names. We cannot verify the wording on
+physical signs or infer the caste of owners or customers.
 
-Confirmed identity branding ranges from `r pct(min(any$p))` to
-`r pct(max(any$p))` of captured listings across the sampled districts.
+Under our dictionary and review rules, `r pct(min(any$p))` to
+`r pct(max(any$p))` of captured listings in each district contain a marker.
+The high end depends on how we treat place names. In Mysuru, ignoring
+“Mysore” and “Mysuru” as markers reduces the count from
+`r any$confirmed[any$region_id == "mys2"]` to `r mysuru_sensitivity$confirmed`
+of `r mysuru_sensitivity$n` listings (`r pct(mysuru_sensitivity$p)`).
 Explicit upper-caste labels occur in at most
 `r pct(max(main$p[main$group == "upper_caste"]))` of captured names. The southern collections
 feature regional cuisine; surnames and merchant communities account for more
@@ -53,6 +60,8 @@ main |>
     `Upper-caste, %` = sprintf("%.2f", 100 * upper_caste), Unresolved = unresolved) |>
   knitr::kable(align = c("l", rep("r", 7)))
 ```
+
+Categories can overlap. Each matching listing counts once in the “Any” column.
 
 The intervals are conditional 95% percentile bootstrap intervals over query
 points, using the collector's retained first-capture assignments. They do
