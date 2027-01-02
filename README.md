@@ -98,7 +98,7 @@ audit](docs/methods.md).
 ## Reproduce
 
 R owns analysis and reporting; Python owns collection and model
-adjudication. Use R with the packages in `renv.lock`, Python 3.12 or
+adjudication. Use R with the packages in `renv.lock`, Python 3.14 or
 later, uv, and Pandoc. The SC/ST surname supplement also requires the
 companion Parquet lookup.
 
