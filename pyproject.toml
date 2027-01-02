@@ -2,7 +2,7 @@
 name = "naan-significant"
 version = "0.1.0"
 description = "Collection and adjudication tools for restaurant-name research"
-requires-python = ">=3.12"
+requires-python = ">=3.14"
 dependencies = ["googlemaps>=4.10", "requests>=2.31", "pyshp>=2.3"]
 
 [dependency-groups]
@@ -13,7 +13,7 @@ package = false
 
 [tool.black]
 line-length = 88
-target-version = ["py312"]
+target-version = ["py314"]
 
 [tool.isort]
 profile = "black"
