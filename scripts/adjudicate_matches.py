@@ -139,7 +139,7 @@ def run_batches(
             for a in parsed.get("answers", []):
                 try:
                     answers[int(a.get("id"))] = a
-                except (TypeError, ValueError):
+                except TypeError, ValueError:
                     continue
         except Exception as e:  # keep going; unanswered items retry on re-run
             print(f"  batch failed ({e}); will retry on next run", file=sys.stderr)
